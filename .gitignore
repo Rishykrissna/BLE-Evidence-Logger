@@ -1,0 +1,8 @@
+
+evidence/*
+!evidence/.gitkeep
+!evidence/README.md
+build/
+dist/
+__pycache__/
+.venv/
